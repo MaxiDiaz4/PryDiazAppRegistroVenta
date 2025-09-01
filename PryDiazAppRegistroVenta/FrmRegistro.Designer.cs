@@ -37,6 +37,7 @@
             CmbProducto = new ComboBox();
             CmbCantidad = new ComboBox();
             BtnRegistrar = new Button();
+            BtnCancelar = new Button();
             SuspendLayout();
             // 
             // LblFecha
@@ -56,7 +57,6 @@
             LblProducto.Size = new Size(56, 15);
             LblProducto.TabIndex = 1;
             LblProducto.Text = "Producto";
-            LblProducto.Click += this.label2_Click;
             // 
             // LblCantidad
             // 
@@ -85,9 +85,10 @@
             // 
             // DtpFecha
             // 
+            DtpFecha.Format = DateTimePickerFormat.Short;
             DtpFecha.Location = new Point(237, 88);
             DtpFecha.Name = "DtpFecha";
-            DtpFecha.Size = new Size(200, 23);
+            DtpFecha.Size = new Size(100, 23);
             DtpFecha.TabIndex = 7;
             // 
             // CmbProducto
@@ -108,18 +109,28 @@
             // 
             // BtnRegistrar
             // 
-            BtnRegistrar.Location = new Point(341, 340);
+            BtnRegistrar.Location = new Point(445, 336);
             BtnRegistrar.Name = "BtnRegistrar";
             BtnRegistrar.Size = new Size(134, 51);
             BtnRegistrar.TabIndex = 10;
             BtnRegistrar.Text = "Registrar";
             BtnRegistrar.UseVisualStyleBackColor = true;
             // 
+            // BtnCancelar
+            // 
+            BtnCancelar.Location = new Point(270, 336);
+            BtnCancelar.Name = "BtnCancelar";
+            BtnCancelar.Size = new Size(130, 51);
+            BtnCancelar.TabIndex = 11;
+            BtnCancelar.Text = "Cancelar";
+            BtnCancelar.UseVisualStyleBackColor = true;
+            // 
             // FrmRegistro
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(800, 450);
+            Controls.Add(BtnCancelar);
             Controls.Add(BtnRegistrar);
             Controls.Add(CmbCantidad);
             Controls.Add(CmbProducto);
@@ -146,5 +157,6 @@
         private ComboBox CmbProducto;
         private ComboBox CmbCantidad;
         private Button BtnRegistrar;
+        private Button BtnCancelar;
     }
 }
